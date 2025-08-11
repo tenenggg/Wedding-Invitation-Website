@@ -41,15 +41,4 @@ Visit: [http://localhost:3000](http://localhost:3000)
 
 ---
 
-## 🎨 Customization
-- Update text, dates, and event details in the relevant components.  
-- Modify `tailwind.config.js` for custom colors or fonts.  
-
----
-
-## 📸 Preview
-*(Add your screenshot or demo GIF here)*
-
----
-
 💍 Made with love for a special day 💖
